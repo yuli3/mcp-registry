@@ -1,0 +1,17 @@
+name: oiyo-calculations
+type: remote
+meta:
+  category: finance
+  tags:
+    - finance
+    - tax
+    - payroll
+    - korea
+    - remote
+about:
+  title: OIYO Calculations
+  description: Tax, payroll, labor and benefit calculators for South Korea and 11 other countries, with dated rates and official sources. Four tools find and run every calculator. Read-only, no sign-in.
+  icon: https://oiyo.net/icon-192.png
+remote:
+  transport_type: streamable-http
+  url: https://api-oiyo.861106.workers.dev/mcp/lite
